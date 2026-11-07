@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Secrets / local config
+.env
+.env.*
+
+# AWS CDK build output (added later)
+cdk.out/
+
+# Generated sample data (can be regenerated)
+data/generated/
+data/scanned/

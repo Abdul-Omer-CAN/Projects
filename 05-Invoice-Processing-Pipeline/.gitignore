@@ -14,3 +14,9 @@ cdk.out/
 # Generated sample data (can be regenerated)
 data/generated/
 data/scanned/
+
+# Lambda build output (recreated by scripts/build_lambda.py)
+build/
+
+# CDK output
+infra/cdk.out/
